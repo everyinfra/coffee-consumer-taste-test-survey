@@ -1,0 +1,494 @@
+{
+  "repo": "coffee-consumer-taste-test-survey",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "Great_American_Coffee_Taste_Test.parquet",
+      "rows": 4043,
+      "bytes": 345688,
+      "columns": [
+        {
+          "column": "Submission ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What is your age?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How many cups of coffee do you typically drink per day?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Where do you typically drink coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Where do you typically drink coffee? (At home)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Where do you typically drink coffee? (At the office)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Where do you typically drink coffee? (On the go)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Where do you typically drink coffee? (At a cafe)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Where do you typically drink coffee? (None of these)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (Pour over)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (French press)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (Espresso)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (Coffee brewing machine (e.g. Mr. Coffee))",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (Pod/capsule machine (e.g. Keurig/Nespresso))",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (Instant coffee)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (Bean-to-cup machine)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (Cold brew)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (Coffee extract (e.g. Cometeer))",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How do you brew coffee at home? (Other)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How else do you brew coffee at home?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "On the go, where do you typically purchase coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "On the go, where do you typically purchase coffee? (National chain (e.g. Starbucks, Dunkin))",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "On the go, where do you typically purchase coffee? (Local cafe)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "On the go, where do you typically purchase coffee? (Drive-thru)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "On the go, where do you typically purchase coffee? (Specialty coffee shop)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "On the go, where do you typically purchase coffee? (Deli or supermarket)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "On the go, where do you typically purchase coffee? (Other)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Where else do you purchase coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What is your favorite coffee drink?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Please specify what your favorite coffee drink is",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you usually add anything to your coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you usually add anything to your coffee? (No - just black)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you usually add anything to your coffee? (Milk, dairy alternative, or coffee creamer)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you usually add anything to your coffee? (Sugar or sweetener)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you usually add anything to your coffee? (Flavor syrup)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you usually add anything to your coffee? (Other)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What else do you add to your coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add? (Whole milk)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add? (Skim milk)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add? (Half and half)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add? (Coffee creamer)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add? (Flavored coffee creamer)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add? (Oat milk)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add? (Almond milk)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add? (Soy milk)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of dairy do you add? (Other)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of sugar or sweetener do you add?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of sugar or sweetener do you add? (Granulated Sugar)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of sugar or sweetener do you add? (Artificial Sweeteners (e.g., Splenda))",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of sugar or sweetener do you add? (Honey)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of sugar or sweetener do you add? (Maple Syrup)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of sugar or sweetener do you add? (Stevia)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of sugar or sweetener do you add? (Agave Nectar)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of sugar or sweetener do you add? (Brown Sugar)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of sugar or sweetener do you add? (Raw Sugar (Turbinado))",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of flavorings do you add?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of flavorings do you add? (Vanilla Syrup)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of flavorings do you add? (Caramel Syrup)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of flavorings do you add? (Hazelnut Syrup)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of flavorings do you add? (Cinnamon (Ground or Stick))",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of flavorings do you add? (Peppermint Syrup)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What kind of flavorings do you add? (Other)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What other flavoring do you use?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Before today's tasting, which of the following best described what kind of coffee you like?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How strong do you like your coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What roast level of coffee do you prefer?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "How much caffeine do you like in your coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Lastly, how would you rate your own coffee expertise?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee A - Bitterness",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee A - Acidity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee A - Personal Preference",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee A - Notes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee B - Bitterness",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee B - Acidity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee B - Personal Preference",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee B - Notes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee C - Bitterness",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee C - Acidity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee C - Personal Preference",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee C - Notes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee D - Bitterness",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee D - Acidity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee D - Personal Preference",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Coffee D - Notes",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Between Coffee A, Coffee B, and Coffee C which did you prefer?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Between Coffee A and Coffee D, which did you prefer?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Lastly, what was your favorite overall coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you work from home or in person?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "In total, much money do you typically spend on coffee in a month?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Why do you drink coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Why do you drink coffee? (It tastes good)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Why do you drink coffee? (I need the caffeine)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Why do you drink coffee? (I need the ritual)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Why do you drink coffee? (It makes me go to the bathroom)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Why do you drink coffee? (Other)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Other reason for drinking coffee",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you like the taste of coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you know where your coffee comes from?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What is the most you've ever paid for a cup of coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "What is the most you'd ever be willing to pay for a cup of coffee?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you feel like you’re getting good value for your money when you buy coffee at a cafe?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Approximately how much have you spent on coffee equipment in the past 5 years?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Do you feel like you’re getting good value for your money with regards to your coffee equipment?",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Gender",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Education Level",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Ethnicity/Race",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Employment Status",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Number of Children",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Political Affiliation",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column111",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "QUESTION_KEY.parquet",
+      "rows": 56,
+      "bytes": 4712,
+      "columns": [
+        {
+          "column": "Question Order",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Question",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Survey Section",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Question Type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Answer Choices",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Notes",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
